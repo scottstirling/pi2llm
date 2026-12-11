@@ -66,17 +66,6 @@ Start getting data-driven recommendations and analysis tailored to *your* image,
 
 ---
 
-## Installation
-
-1.  **Download the Script:** Download the `main` branch of this repository as a `.zip` file and extract it to a memorable location.
-2.  **Open PixInsight.**
-3.  Go to the main menu and select `Script > Feature Scripts...`.
-4.  In the Feature Scripts dialog, click the **"Add"** button.
-5.  Navigate to the location where you extracted the repository and select the **`pi2llm`** folder (the folder that contains `pi2llm-main.js` and the `lib` sub-folder).
-6.  Click **"Done"**.
-
-The LLM Assistant should appear under the `Script > Utilities` menu as `LLM Assistant`.
-
 ## ⚠️ Important Update: Standalone Distribution (Non-CPD)
 
 This project is no longer distributed through a Certified PixInsight Developer (CPD) repository. Because it is pure PJSR (`.js`), you can continue to download, inspect, and run it directly in PixInsight **1.9.6+** without needing an update repository.
@@ -93,6 +82,25 @@ This project is no longer distributed through a Certified PixInsight Developer (
    - Open **Script > Feature Scripts**.
    - Click **Add**, select the extracted folder, and click **Done**.
    - The script will now appear under **Script > ...** as usual.
+
+### Upgrading from an Old Repository Install
+
+If you previously installed this script via a PixInsight update repository:
+
+1. Open **Resources > Updates > Manage Repositories** and remove the old repository URL.
+2. Delete the old script files from your PixInsight `src/scripts` directory (or let **Feature Scripts > Regenerate** clear the stale entry) so you don't run into conflicts with older signed files.
+3. Follow the 3-step manual installation above.
+
+## Installation (pre-PixInsight 1.9.6)
+
+1.  **Download the Script:** Download the `main` branch of this repository as a `.zip` file and extract it to a memorable location.
+2.  **Open PixInsight.**
+3.  Go to the main menu and select `Script > Feature Scripts...`.
+4.  In the Feature Scripts dialog, click the **"Add"** button.
+5.  Navigate to the location where you extracted the repository and select the **`pi2llm`** folder (the folder that contains `pi2llm-main.js` and the `lib` sub-folder).
+6.  Click **"Done"**.
+
+The LLM Assistant should appear under the `Script > Utilities` menu as `LLM Assistant`.
 
 ---
 
