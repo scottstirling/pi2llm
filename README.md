@@ -4,7 +4,7 @@
 
 **LLM Assistant for PixInsight** is a script that integrates a local or cloud-based Large Language Model (LLM) directly into your PixInsight workspace. It acts as an astrophotography processing assistant, aware of a selected image's specific data and metadata, to provide advice on next processing steps, help understand the image data, and generate descriptions of finished work.
 
-Start getting data-driven recommendations tailored to *your* image, right inside PixInsight.
+Start getting data-driven recommendations and analysis tailored to *your* image, right inside PixInsight.
 
 ---
 
@@ -76,6 +76,23 @@ Start getting data-driven recommendations tailored to *your* image, right inside
 6.  Click **"Done"**.
 
 The LLM Assistant should appear under the `Script > Utilities` menu as `LLM Assistant`.
+
+## ⚠️ Important Update: Standalone Distribution (Non-CPD)
+
+This project is no longer distributed through a Certified PixInsight Developer (CPD) repository. Because it is pure PJSR (`.js`), you can continue to download, inspect, and run it directly in PixInsight **1.9.6+** without needing an update repository.
+
+### How to Install & Run (PixInsight 1.9.6+)
+
+1. **Download the code:**
+   - Download the latest release ZIP from the **Releases** tab (or clone this repository) and extract it to a permanent folder outside your PixInsight installation directory (e.g., `~/PixInsight-Scripts/pi2llm`).
+2. **Allow unsigned scripts:**
+   - In PixInsight, go to **Edit > Global Preferences > Security**.
+   - Ensure **Allow execution of unsigned scripts** is checked.
+   - *NOTE: Because this script communicates with local/remote LLM endpoints, PixInsight 1.9.6+ may prompt you to allow network access when running an unsigned script.*
+3. **Register the script:**
+   - Open **Script > Feature Scripts**.
+   - Click **Add**, select the extracted folder, and click **Done**.
+   - The script will now appear under **Script > ...** as usual.
 
 ---
 
@@ -167,4 +184,12 @@ Here is a response from Gemini Flash 2.0 explaining how UnsharpMask and Convolut
 ## Feedback and Contributions
 
 This is a new tool, and I welcome your feedback! If you encounter bugs, have ideas for new features, or would like to contribute, please [open an issue](https://github.com/scottstirling/pi2llm/issues) on the GitHub repository.  Thank you
+
+
+## Acknowledgements and Thanks
+
+Thank you to users and contributors for bug reports and code fixes, namely:
+  - [https://github.com/eames63](eames63) for bug reporting, code contributions and discussion
+  - [https://github.com/jjmartres](jjmartes) for code contributions and testing
+  - [https://github.com/Tak102](Tak102) for testing on macOS Apple Silicon and thoughtful code contributions and a fork exploring other changes
 
